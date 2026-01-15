@@ -73,7 +73,32 @@ class BookShelfService {
             }
             return response;
         } catch(error) {
-            logger.error("Something went wrong in Book Shelf Service : addBookToShelf", error);
+            logger.error("Something went wrong in Book Shelf Service : getAllBooksForAShelf", error);
+            throw error;
+        }
+    }
+
+    removeBookFromShelf = async (userId, shelfId, bookId) => {
+        try {
+            const shelf = await this.bookShelfRepository.getShelfById(userId, shelfId);
+            if(!shelf) {
+                throw new ClientError({
+                    message: 'No Shelf found for the user',
+                    explanation: 'Book Shelf not found for the given user'
+                })
+            }
+            // Check if book exists in shelf
+            const bookExists = shelf.books.some(book => book._id.toString() === bookId);
+            if(!bookExists) {
+                throw new ClientError({
+                    message: 'Book not in shelf',
+                    explanation: 'The book you are trying to remove is not in this shelf'
+                })
+            }
+            const updatedShelf = await this.bookShelfRepository.removeBookFromShelf(userId, shelfId, bookId);
+            return updatedShelf;
+        } catch(error) {
+            logger.error("Something went wrong in Book Shelf Service : removeBookFromShelf", error);
             throw error;
         }
     }

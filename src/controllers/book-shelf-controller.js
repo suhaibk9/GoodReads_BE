@@ -99,6 +99,27 @@ class BookShelfController {
                     .json(customErrorResponse(error));
         }
     }
+
+    removeBookFromShelf = async (req, res) => {
+        try {
+            const shelf = await this.bookShelfService.removeBookFromShelf(req.user, req.params.shelfId, req.params.bookId);
+            return res.status(StatusCodes.OK).json({
+                message: 'Successfully removed book from the BookShelf',
+                err: {},
+                data: shelf,
+                success: true
+            });
+        } catch(error) {
+            if(!error.statusCode) {
+                return res
+                        .status(StatusCodes.INTERNAL_SERVER_ERROR)
+                        .json(internalServerErrorResponse(error));
+            }
+            return res
+                    .status(error.statusCode)
+                    .json(customErrorResponse(error));
+        }
+    }
 }
 
 module.exports = new BookShelfController();

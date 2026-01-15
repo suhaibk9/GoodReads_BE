@@ -63,6 +63,12 @@ router.patch(
     BookShelfController.addBookToShelf
 )
 
+router.delete(
+    '/bookshelves/:shelfId/remove/:bookId',
+    AuthMiddlewares.isAuthenticated,
+    BookShelfController.removeBookFromShelf
+)
+
 router.get(
     '/bookshelves/:shelf',
     AuthMiddlewares.isAuthenticated,

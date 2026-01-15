@@ -61,6 +61,38 @@ class BookShelfRepository extends CrudRepository {
             throw error;
         }
     }
+
+    removeBookFromShelf = async (userId, shelfId, bookId) => {
+        try {
+            const shelf = await BookShelf.findOneAndUpdate(
+                {
+                    userId: userId,
+                    _id: shelfId
+                },
+                {
+                    $pull: { books: bookId }
+                },
+                { new: true }
+            );
+            return shelf;
+        } catch(error) {
+            logger.error('Something went wrong in BookShelf Repository : removeBookFromShelf', error);
+            throw error;
+        }
+    }
+
+    getShelfById = async (userId, shelfId) => {
+        try {
+            const shelf = await BookShelf.findOne({
+                userId: userId,
+                _id: shelfId
+            }).populate('books');
+            return shelf;
+        } catch(error) {
+            logger.error('Something went wrong in BookShelf Repository : getShelfById', error);
+            throw error;
+        }
+    }
 }
 
 module.exports = BookShelfRepository;

@@ -30,6 +30,10 @@ const bookSchema = new mongoose.Schema({
         type: Number,
         default: 0,
         required: [true, "Can't be blank"]
+    },
+    imageUrl: {
+        type: String,
+        default: 'https://via.placeholder.com/300x450?text=No+Cover+Image'
     }
 }, {timestamps: true});
 
