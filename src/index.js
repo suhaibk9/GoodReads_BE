@@ -45,4 +45,12 @@ const setupAndStartServer = function () {
   });
 };
 
+// One-off: replace the placeholder books, then this is removed again.
+require("mongoose").connection.once("connected", () =>
+  require("./seeders/real-books-seeder")
+    .seedRealBooks()
+    .then((count) => console.log(`Replaced ${count} placeholder books`))
+    .catch((error) => console.error(`No books were replaced: ${error.message}`))
+);
+
 setupAndStartServer();
