@@ -1,0 +1,1350 @@
+[
+  {
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Classic"
+    ],
+    "description": "A snowbound train, a passenger stabbed in a locked compartment, and a carriage full of suspects. Hercule Poirot has to solve it before the line is cleared.",
+    "pages": 240,
+    "publishDate": "1934",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11100465-L.jpg"
+  },
+  {
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Crime"
+    ],
+    "description": "Ten strangers are invited to an island off the Devon coast. Each is accused of an old crime, and then they begin to die one by one.",
+    "pages": 222,
+    "publishDate": "1939",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13685008-L.jpg"
+  },
+  {
+    "title": "Death on the Nile",
+    "author": "Agatha Christie",
+    "genres": [
+      "Mystery",
+      "Crime"
+    ],
+    "description": "A young heiress is shot dead on her honeymoon cruise. Poirot finds that almost everyone on board had a reason to want her gone.",
+    "pages": 276,
+    "publishDate": "1937",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14066646-L.jpg"
+  },
+  {
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Classic"
+    ],
+    "description": "A wealthy man is killed in a quiet English village, and Poirot comes out of retirement to investigate. Its ending is still argued about.",
+    "pages": 256,
+    "publishDate": "1926",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13151356-L.jpg"
+  },
+  {
+    "title": "The A.B.C. Murders",
+    "author": "Agatha Christie",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Thriller"
+    ],
+    "description": "A killer works through the alphabet, leaving a railway guide beside each body and writing to Poirot before every murder.",
+    "pages": 227,
+    "publishDate": "1936",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14573514-L.jpg"
+  },
+  {
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "genres": [
+      "Classic",
+      "Adventure",
+      "Fiction"
+    ],
+    "description": "Huck flees his violent father and travels down the Mississippi by raft with Jim, who is escaping slavery.",
+    "pages": 346,
+    "publishDate": "1884",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8157718-L.jpg"
+  },
+  {
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "genres": [
+      "Classic",
+      "Adventure",
+      "Children's"
+    ],
+    "description": "A mischievous boy in a small Mississippi river town skips school, falls in love and witnesses a murder in the graveyard.",
+    "pages": 253,
+    "publishDate": "1876",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12043351-L.jpg"
+  },
+  {
+    "title": "A Connecticut Yankee in King Arthur's Court",
+    "author": "Mark Twain",
+    "genres": [
+      "Classic",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "description": "A blow to the head sends a Victorian engineer back to Camelot, where he sets about modernising the kingdom.",
+    "pages": 397,
+    "publishDate": "1889",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9168732-L.jpg"
+  },
+  {
+    "title": "The Prince and the Pauper",
+    "author": "Mark Twain",
+    "genres": [
+      "Classic",
+      "Historical Fiction",
+      "Children's"
+    ],
+    "description": "A London beggar boy and the young Edward VI look so alike that they swap clothes, then find they cannot easily swap back.",
+    "pages": 256,
+    "publishDate": "1881",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8221267-L.jpg"
+  },
+  {
+    "title": "Pudd'nhead Wilson",
+    "author": "Mark Twain",
+    "genres": [
+      "Classic",
+      "Crime",
+      "Fiction"
+    ],
+    "description": "An enslaved mother switches her baby with her master's son. Years later, a small-town lawyer with a fingerprint collection uncovers it.",
+    "pages": 174,
+    "publishDate": "1894",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6633490-L.jpg"
+  },
+  {
+    "title": "Mrs Dalloway",
+    "author": "Virginia Woolf",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "One June day in London, as Clarissa Dalloway prepares for a party and a war veteran elsewhere in the city falls apart.",
+    "pages": 224,
+    "publishDate": "1925",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6397580-L.jpg"
+  },
+  {
+    "title": "To the Lighthouse",
+    "author": "Virginia Woolf",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "The Ramsay family plan a trip to a lighthouse near their Scottish holiday home. It takes ten years and a war before they go.",
+    "pages": 242,
+    "publishDate": "1927",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8231846-L.jpg"
+  },
+  {
+    "title": "Orlando",
+    "author": "Virginia Woolf",
+    "genres": [
+      "Classic",
+      "Fantasy",
+      "Historical Fiction"
+    ],
+    "description": "A young Elizabethan nobleman lives for more than three centuries and, partway through, wakes up as a woman.",
+    "pages": 226,
+    "publishDate": "1928",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/3240273-L.jpg"
+  },
+  {
+    "title": "The Waves",
+    "author": "Virginia Woolf",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "Six friends speak in turn, from childhood to old age, in a novel built almost entirely from their inner voices.",
+    "pages": 256,
+    "publishDate": "1931",
+    "rating": 4.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/119517-L.jpg"
+  },
+  {
+    "title": "A Room of One's Own",
+    "author": "Virginia Woolf",
+    "genres": [
+      "Non-Fiction",
+      "Classic"
+    ],
+    "description": "An essay on women and writing, arguing that a woman needs money and a room of her own if she is to write fiction.",
+    "pages": 144,
+    "publishDate": "1929",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6559057-L.jpg"
+  },
+  {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "genres": [
+      "Historical Fiction",
+      "Fiction",
+      "Horror"
+    ],
+    "description": "Sethe escaped slavery, but her house in Ohio is haunted by the daughter she lost. Then a young woman calling herself Beloved arrives.",
+    "pages": 321,
+    "publishDate": "1987",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8261367-L.jpg"
+  },
+  {
+    "title": "Song of Solomon",
+    "author": "Toni Morrison",
+    "genres": [
+      "Fiction",
+      "Historical Fiction"
+    ],
+    "description": "Macon \"Milkman\" Dead goes south looking for gold and finds the history of his family instead.",
+    "pages": 341,
+    "publishDate": "1977",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9317262-L.jpg"
+  },
+  {
+    "title": "The Bluest Eye",
+    "author": "Toni Morrison",
+    "genres": [
+      "Fiction",
+      "Drama"
+    ],
+    "description": "In 1940s Ohio, a Black girl called Pecola prays for blue eyes, believing they would make her loved.",
+    "pages": 181,
+    "publishDate": "1970",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15152696-L.jpg"
+  },
+  {
+    "title": "Sula",
+    "author": "Toni Morrison",
+    "genres": [
+      "Fiction",
+      "Drama"
+    ],
+    "description": "Two girls grow up as best friends in an Ohio hillside community. Their lives as women pull the friendship apart.",
+    "pages": 174,
+    "publishDate": "1973",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8384008-L.jpg"
+  },
+  {
+    "title": "Jazz",
+    "author": "Toni Morrison",
+    "genres": [
+      "Historical Fiction",
+      "Fiction",
+      "Romance"
+    ],
+    "description": "In 1920s Harlem, a salesman shoots his teenage lover, and his wife tries to understand the girl who died.",
+    "pages": 235,
+    "publishDate": "1992",
+    "rating": 3.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9317239-L.jpg"
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "genres": [
+      "Science Fiction",
+      "Classic"
+    ],
+    "description": "Hari Seldon can predict the fall of the Galactic Empire. He sets up a colony of scientists to shorten the dark age that will follow.",
+    "pages": 240,
+    "publishDate": "1951",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14612610-L.jpg"
+  },
+  {
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "genres": [
+      "Science Fiction",
+      "Classic"
+    ],
+    "description": "Linked stories about robots bound by three laws, and the odd ways those laws can go wrong.",
+    "pages": 235,
+    "publishDate": "1950",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12385229-L.jpg"
+  },
+  {
+    "title": "The Caves of Steel",
+    "author": "Isaac Asimov",
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Crime"
+    ],
+    "description": "In a covered-over New York of the future, a detective who dislikes robots is given one as a partner on a murder case.",
+    "pages": 246,
+    "publishDate": "1954",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13790511-L.jpg"
+  },
+  {
+    "title": "The Gods Themselves",
+    "author": "Isaac Asimov",
+    "genres": [
+      "Science Fiction"
+    ],
+    "description": "A source of free energy from a parallel universe looks perfect, until a scientist works out what it will do to the Sun.",
+    "pages": 304,
+    "publishDate": "1972",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/911190-L.jpg"
+  },
+  {
+    "title": "The End of Eternity",
+    "author": "Isaac Asimov",
+    "genres": [
+      "Science Fiction",
+      "Romance"
+    ],
+    "description": "An organisation outside time edits history for humanity's own good. One of its technicians falls in love with someone he is meant to erase.",
+    "pages": 255,
+    "publishDate": "1955",
+    "rating": 4.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6622699-L.jpg"
+  },
+  {
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "genres": [
+      "Young Adult",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "description": "Katniss Everdeen takes her sister's place in a televised contest where 24 teenagers fight until one is left.",
+    "pages": 397,
+    "publishDate": "2008",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12646537-L.jpg"
+  },
+  {
+    "title": "Catching Fire",
+    "author": "Suzanne Collins",
+    "genres": [
+      "Young Adult",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "description": "Katniss survived the Games, but her defiance has started unrest. The Capitol's answer is to send her back into the arena.",
+    "pages": 400,
+    "publishDate": "2009",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12646539-L.jpg"
+  },
+  {
+    "title": "Mockingjay",
+    "author": "Suzanne Collins",
+    "genres": [
+      "Young Adult",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "description": "The districts are at war with the Capitol, and the rebels want Katniss as the face of their campaign.",
+    "pages": 424,
+    "publishDate": "2010",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12646459-L.jpg"
+  },
+  {
+    "title": "The Ballad of Songbirds and Snakes",
+    "author": "Suzanne Collins",
+    "genres": [
+      "Young Adult",
+      "Science Fiction"
+    ],
+    "description": "Decades before Katniss, an ambitious student named Coriolanus Snow is assigned to mentor a tribute in the tenth Hunger Games.",
+    "pages": 528,
+    "publishDate": "2020",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14421833-L.jpg"
+  },
+  {
+    "title": "Gregor the Overlander",
+    "author": "Suzanne Collins",
+    "genres": [
+      "Children's",
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "A boy falls through a grate in his laundry room and lands in a world of giant bats, rats and cockroaches beneath New York.",
+    "pages": 311,
+    "publishDate": "2003",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8345963-L.jpg"
+  },
+  {
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "An ageing Cuban fisherman, 84 days without a catch, hooks the largest marlin of his life far out in the Gulf Stream.",
+    "pages": 132,
+    "publishDate": "1952",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/463307-L.jpg"
+  },
+  {
+    "title": "A Farewell to Arms",
+    "author": "Ernest Hemingway",
+    "genres": [
+      "Classic",
+      "Romance",
+      "Historical Fiction"
+    ],
+    "description": "An American ambulance driver in the Italian army falls in love with a British nurse during the First World War.",
+    "pages": 332,
+    "publishDate": "1929",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7226599-L.jpg"
+  },
+  {
+    "title": "For Whom the Bell Tolls",
+    "author": "Ernest Hemingway",
+    "genres": [
+      "Classic",
+      "Historical Fiction",
+      "Fiction"
+    ],
+    "description": "During the Spanish Civil War, an American volunteer joins a band of guerrillas in the mountains to blow up a bridge.",
+    "pages": 480,
+    "publishDate": "1940",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2560810-L.jpg"
+  },
+  {
+    "title": "The Sun Also Rises",
+    "author": "Ernest Hemingway",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "A group of American and British expatriates drift from the cafés of Paris to the bullfights of Pamplona.",
+    "pages": 248,
+    "publishDate": "1926",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/78741-L.jpg"
+  },
+  {
+    "title": "A Moveable Feast",
+    "author": "Ernest Hemingway",
+    "genres": [
+      "Autobiography",
+      "Non-Fiction",
+      "Classic"
+    ],
+    "description": "Hemingway looks back on being young, poor and learning to write in 1920s Paris.",
+    "pages": 209,
+    "publishDate": "1964",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7268728-L.jpg"
+  },
+  {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "Pip, an orphan raised by a blacksmith, comes into money from an unknown benefactor and sets out to become a gentleman.",
+    "pages": 482,
+    "publishDate": "1861",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/5036688-L.jpg"
+  },
+  {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "genres": [
+      "Classic",
+      "Historical Fiction"
+    ],
+    "description": "Lives in London and Paris are drawn together by the French Revolution and the shadow of the guillotine.",
+    "pages": 388,
+    "publishDate": "1859",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13301713-L.jpg"
+  },
+  {
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "genres": [
+      "Classic",
+      "Crime",
+      "Fiction"
+    ],
+    "description": "A boy born in a workhouse runs away to London and falls in with Fagin's gang of young pickpockets.",
+    "pages": 414,
+    "publishDate": "1838",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13300802-L.jpg"
+  },
+  {
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "A man tells the story of his life, from a harsh childhood to becoming a writer. Dickens called it his favourite of his own books.",
+    "pages": 745,
+    "publishDate": "1850",
+    "rating": 4.5,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1048892-L.jpg"
+  },
+  {
+    "title": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "genres": [
+      "Classic",
+      "Fantasy",
+      "Children's"
+    ],
+    "description": "Ebenezer Scrooge hates Christmas, until three spirits show him his past, his present and what is coming.",
+    "pages": 114,
+    "publishDate": "1843",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8889461-L.jpg"
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "genres": [
+      "Fiction",
+      "Fantasy",
+      "Classic"
+    ],
+    "description": "Seven generations of the Buendía family live, love and repeat each other's mistakes in the town of Macondo.",
+    "pages": 422,
+    "publishDate": "1967",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15773115-L.jpg"
+  },
+  {
+    "title": "Love in the Time of Cholera",
+    "author": "Gabriel García Márquez",
+    "genres": [
+      "Romance",
+      "Fiction"
+    ],
+    "description": "Florentino waits more than fifty years for Fermina, and declares his love again on the day her husband is buried.",
+    "pages": 348,
+    "publishDate": "1985",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11132071-L.jpg"
+  },
+  {
+    "title": "Chronicle of a Death Foretold",
+    "author": "Gabriel García Márquez",
+    "genres": [
+      "Fiction",
+      "Crime"
+    ],
+    "description": "Everyone in town knows that Santiago Nasar is going to be killed. The narrator tries to work out why nobody stopped it.",
+    "pages": 128,
+    "publishDate": "1981",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8297056-L.jpg"
+  },
+  {
+    "title": "The Autumn of the Patriarch",
+    "author": "Gabriel García Márquez",
+    "genres": [
+      "Fiction",
+      "Drama"
+    ],
+    "description": "The long, lonely rule of a Caribbean dictator, told in sentences that run on for pages.",
+    "pages": 255,
+    "publishDate": "1975",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15453922-L.jpg"
+  },
+  {
+    "title": "Of Love and Other Demons",
+    "author": "Gabriel García Márquez",
+    "genres": [
+      "Fiction",
+      "Romance",
+      "Historical Fiction"
+    ],
+    "description": "In colonial Colombia, a girl bitten by a rabid dog is thought to be possessed. The priest sent to exorcise her falls in love with her.",
+    "pages": 147,
+    "publishDate": "1994",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9264564-L.jpg"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Children's"
+    ],
+    "description": "Bilbo Baggins, who likes a quiet life, is talked into helping thirteen dwarves take back their treasure from a dragon.",
+    "pages": 310,
+    "publishDate": "1937",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14627509-L.jpg"
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "description": "Frodo inherits a ring of terrible power and leaves the Shire with eight companions to see it destroyed.",
+    "pages": 492,
+    "publishDate": "1954",
+    "rating": 4.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15244480-L.jpg"
+  },
+  {
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "description": "The fellowship is broken. Some ride to war in Rohan while Frodo and Sam follow Gollum towards Mordor.",
+    "pages": 435,
+    "publishDate": "1954",
+    "rating": 4.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15244481-L.jpg"
+  },
+  {
+    "title": "The Return of the King",
+    "author": "J.R.R. Tolkien",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "description": "Armies gather at Minas Tirith as Frodo and Sam make the last climb to Mount Doom.",
+    "pages": 502,
+    "publishDate": "1955",
+    "rating": 4.5,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15244483-L.jpg"
+  },
+  {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien",
+    "genres": [
+      "Fantasy",
+      "Classic"
+    ],
+    "description": "The myths and early history of Middle-earth, from its creation to the wars over three stolen jewels.",
+    "pages": 423,
+    "publishDate": "1977",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14627042-L.jpg"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genres": [
+      "Fiction",
+      "Adventure",
+      "Fantasy"
+    ],
+    "description": "A shepherd boy from Andalusia crosses the desert in search of treasure he has seen in a dream.",
+    "pages": 198,
+    "publishDate": "1988",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8314135-L.jpg"
+  },
+  {
+    "title": "Brida",
+    "author": "Paulo Coelho",
+    "genres": [
+      "Fiction",
+      "Fantasy",
+      "Romance"
+    ],
+    "description": "A young Irish woman looks for teachers who can show her magic, and finds two very different ones.",
+    "pages": 263,
+    "publishDate": "1990",
+    "rating": 3.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/1051985-L.jpg"
+  },
+  {
+    "title": "Veronika Decides to Die",
+    "author": "Paulo Coelho",
+    "genres": [
+      "Fiction",
+      "Drama"
+    ],
+    "description": "After a suicide attempt, Veronika wakes in a psychiatric hospital and is told she has only days to live.",
+    "pages": 191,
+    "publishDate": "1998",
+    "rating": 3.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10199502-L.jpg"
+  },
+  {
+    "title": "Eleven Minutes",
+    "author": "Paulo Coelho",
+    "genres": [
+      "Fiction",
+      "Romance"
+    ],
+    "description": "A young Brazilian woman goes to Geneva hoping for fame, becomes a sex worker, and has to decide what love means to her.",
+    "pages": 304,
+    "publishDate": "2003",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/31228-L.jpg"
+  },
+  {
+    "title": "The Pilgrimage",
+    "author": "Paulo Coelho",
+    "genres": [
+      "Autobiography",
+      "Non-Fiction",
+      "Adventure"
+    ],
+    "description": "Coelho's account of walking the road to Santiago de Compostela, and the exercises his guide set him on the way.",
+    "pages": 272,
+    "publishDate": "1987",
+    "rating": 3.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6393829-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "genres": [
+      "Fantasy",
+      "Children's",
+      "Adventure"
+    ],
+    "description": "On his eleventh birthday, Harry learns that he is a wizard and has a place at Hogwarts School.",
+    "pages": 302,
+    "publishDate": "1997",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15155833-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "genres": [
+      "Fantasy",
+      "Children's",
+      "Adventure"
+    ],
+    "description": "Something is turning Hogwarts students to stone, and a diary with blank pages seems to know why.",
+    "pages": 340,
+    "publishDate": "1998",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15158664-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "genres": [
+      "Fantasy",
+      "Children's",
+      "Adventure"
+    ],
+    "description": "A prisoner has escaped from Azkaban, and everyone believes he is coming for Harry.",
+    "pages": 416,
+    "publishDate": "1999",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10580435-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "genres": [
+      "Fantasy",
+      "Young Adult",
+      "Adventure"
+    ],
+    "description": "Harry's name comes out of the goblet for a dangerous tournament that he never entered.",
+    "pages": 670,
+    "publishDate": "2000",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12059372-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Order of the Phoenix",
+    "author": "J.K. Rowling",
+    "genres": [
+      "Fantasy",
+      "Young Adult",
+      "Adventure"
+    ],
+    "description": "The Ministry denies that Voldemort is back, so Harry and his friends start teaching each other to fight.",
+    "pages": 870,
+    "publishDate": "2003",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15158666-L.jpg"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genres": [
+      "Classic",
+      "Romance"
+    ],
+    "description": "Elizabeth Bennet decides at first sight that Mr Darcy is proud and disagreeable. Both of them turn out to have a lot to learn.",
+    "pages": 352,
+    "publishDate": "1813",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15223895-L.jpg"
+  },
+  {
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "genres": [
+      "Classic",
+      "Romance"
+    ],
+    "description": "Two sisters, one careful and one impulsive, lose their home and find very different ways through love and disappointment.",
+    "pages": 352,
+    "publishDate": "1811",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9278292-L.jpg"
+  },
+  {
+    "title": "Emma",
+    "author": "Jane Austen",
+    "genres": [
+      "Classic",
+      "Romance"
+    ],
+    "description": "Emma Woodhouse is clever, rich and sure of her talent for matchmaking. She is wrong about nearly everyone, herself included.",
+    "pages": 457,
+    "publishDate": "1815",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9278312-L.jpg"
+  },
+  {
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "genres": [
+      "Classic",
+      "Romance"
+    ],
+    "description": "Anne Elliot was persuaded to turn down the man she loved. Eight years later he comes back as a wealthy naval captain.",
+    "pages": 267,
+    "publishDate": "1817",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14347977-L.jpg"
+  },
+  {
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "genres": [
+      "Classic",
+      "Romance",
+      "Fiction"
+    ],
+    "description": "Fanny Price is raised by rich relations who never let her forget it, and sees more clearly than any of them.",
+    "pages": 443,
+    "publishDate": "1814",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/2360548-L.jpg"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "Jay Gatsby throws lavish parties on Long Island in the hope that Daisy Buchanan will one day walk in.",
+    "pages": 187,
+    "publishDate": "1925",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8249104-L.jpg"
+  },
+  {
+    "title": "Tender Is the Night",
+    "author": "F. Scott Fitzgerald",
+    "genres": [
+      "Classic",
+      "Fiction",
+      "Romance"
+    ],
+    "description": "A gifted psychiatrist and his wealthy wife dazzle everyone on the French Riviera while their marriage comes undone.",
+    "pages": 352,
+    "publishDate": "1934",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6984433-L.jpg"
+  },
+  {
+    "title": "This Side of Paradise",
+    "author": "F. Scott Fitzgerald",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "Amory Blaine goes through Princeton, love affairs and a war, trying to work out who he is.",
+    "pages": 270,
+    "publishDate": "1920",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8243609-L.jpg"
+  },
+  {
+    "title": "The Beautiful and Damned",
+    "author": "F. Scott Fitzgerald",
+    "genres": [
+      "Classic",
+      "Fiction",
+      "Drama"
+    ],
+    "description": "A glamorous New York couple wait for a grandfather's fortune, and drink away the years until it comes.",
+    "pages": 439,
+    "publishDate": "1922",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/7152019-L.jpg"
+  },
+  {
+    "title": "The Last Tycoon",
+    "author": "F. Scott Fitzgerald",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "Fitzgerald's unfinished novel about a brilliant Hollywood producer losing his grip on his studio and his health.",
+    "pages": 198,
+    "publishDate": "1941",
+    "rating": 3.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6529427-L.jpg"
+  },
+  {
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "genres": [
+      "Science Fiction",
+      "Fiction",
+      "Classic"
+    ],
+    "description": "In the Republic of Gilead, women have lost every right. Offred is kept only to bear a child for the household she serves.",
+    "pages": 352,
+    "publishDate": "1985",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8231851-L.jpg"
+  },
+  {
+    "title": "The Testaments",
+    "author": "Margaret Atwood",
+    "genres": [
+      "Science Fiction",
+      "Fiction",
+      "Thriller"
+    ],
+    "description": "Fifteen years after The Handmaid's Tale, three women's accounts show how Gilead starts to crack from inside.",
+    "pages": 502,
+    "publishDate": "2019",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12366815-L.jpg"
+  },
+  {
+    "title": "Oryx and Crake",
+    "author": "Margaret Atwood",
+    "genres": [
+      "Science Fiction",
+      "Fiction"
+    ],
+    "description": "Snowman may be the last human alive. He remembers his brilliant friend Crake and how the world ended.",
+    "pages": 389,
+    "publishDate": "2003",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12507658-L.jpg"
+  },
+  {
+    "title": "Alias Grace",
+    "author": "Margaret Atwood",
+    "genres": [
+      "Historical Fiction",
+      "Crime",
+      "Mystery"
+    ],
+    "description": "A doctor interviews Grace Marks, a servant convicted of murder in 1840s Canada who says she cannot remember it.",
+    "pages": 552,
+    "publishDate": "1996",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6642671-L.jpg"
+  },
+  {
+    "title": "The Blind Assassin",
+    "author": "Margaret Atwood",
+    "genres": [
+      "Fiction",
+      "Historical Fiction",
+      "Mystery"
+    ],
+    "description": "An elderly woman looks back on her sister's death and the scandalous novel published under her sister's name.",
+    "pages": 628,
+    "publishDate": "2000",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11041760-L.jpg"
+  },
+  {
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "description": "A murder in the Louvre sets symbologist Robert Langdon on a trail of clues hidden in works of art.",
+    "pages": 489,
+    "publishDate": "2003",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9255229-L.jpg"
+  },
+  {
+    "title": "Angels & Demons",
+    "author": "Dan Brown",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "description": "Langdon has hours to find a bomb hidden in the Vatican while the cardinals gather to choose a new pope.",
+    "pages": 576,
+    "publishDate": "2000",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11408459-L.jpg"
+  },
+  {
+    "title": "Inferno",
+    "author": "Dan Brown",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "description": "Langdon wakes in a Florence hospital with no memory of the last two days and a puzzle based on Dante.",
+    "pages": 576,
+    "publishDate": "2013",
+    "rating": 3.8,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9322673-L.jpg"
+  },
+  {
+    "title": "The Lost Symbol",
+    "author": "Dan Brown",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "description": "A friend is kidnapped, and Langdon has one night to follow Masonic symbols through Washington, D.C.",
+    "pages": 604,
+    "publishDate": "2009",
+    "rating": 3.6,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8373389-L.jpg"
+  },
+  {
+    "title": "Origin",
+    "author": "Dan Brown",
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
+    "description": "A tech billionaire is killed moments before announcing where humans came from. Langdon goes on the run through Spain to find his secret.",
+    "pages": 632,
+    "publishDate": "2017",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11013590-L.jpg"
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "Ned Stark goes south to serve his king and finds a court full of enemies, while something stirs beyond the Wall.",
+    "pages": 801,
+    "publishDate": "1996",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9269962-L.jpg"
+  },
+  {
+    "title": "A Clash of Kings",
+    "author": "George R.R. Martin",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "Five men claim to be king, and a comet hangs over the war between them.",
+    "pages": 761,
+    "publishDate": "1998",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8231751-L.jpg"
+  },
+  {
+    "title": "A Storm of Swords",
+    "author": "George R.R. Martin",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "The war for the Iron Throne reaches its bloodiest point, and more than one wedding goes badly.",
+    "pages": 992,
+    "publishDate": "2000",
+    "rating": 4.5,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15124196-L.jpg"
+  },
+  {
+    "title": "A Feast for Crows",
+    "author": "George R.R. Martin",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "With most of the kings dead, Cersei tightens her hold on King's Landing and makes new enemies.",
+    "pages": 800,
+    "publishDate": "2005",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/6501256-L.jpg"
+  },
+  {
+    "title": "A Dance with Dragons",
+    "author": "George R.R. Martin",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "Daenerys struggles to rule the city she conquered, and Jon Snow makes hard choices at the Wall.",
+    "pages": 1040,
+    "publishDate": "2011",
+    "rating": 4.4,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11298743-L.jpg"
+  },
+  {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "description": "Jack Torrance takes his family to look after an empty hotel for the winter. The hotel has plans for them.",
+    "pages": 506,
+    "publishDate": "1977",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12376585-L.jpg"
+  },
+  {
+    "title": "It",
+    "author": "Stephen King",
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ],
+    "description": "Seven friends beat a shape-shifting monster as children. Nearly thirty years later it wakes up, and they have to go home.",
+    "pages": 1168,
+    "publishDate": "1986",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8569284-L.jpg"
+  },
+  {
+    "title": "Misery",
+    "author": "Stephen King",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "description": "A novelist is rescued from a car crash by his biggest fan, who does not like how his latest book ends.",
+    "pages": 378,
+    "publishDate": "1987",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/8259296-L.jpg"
+  },
+  {
+    "title": "Carrie",
+    "author": "Stephen King",
+    "genres": [
+      "Horror",
+      "Young Adult"
+    ],
+    "description": "A bullied teenager discovers she can move things with her mind, shortly before the school prom.",
+    "pages": 254,
+    "publishDate": "1974",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/9256043-L.jpg"
+  },
+  {
+    "title": "11/22/63",
+    "author": "Stephen King",
+    "genres": [
+      "Science Fiction",
+      "Historical Fiction",
+      "Thriller"
+    ],
+    "description": "A teacher finds a doorway to 1958 and decides to stay long enough to stop the Kennedy assassination.",
+    "pages": 849,
+    "publishDate": "2011",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/10713447-L.jpg"
+  },
+  {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "genres": [
+      "Classic",
+      "Historical Fiction"
+    ],
+    "description": "Five Russian families live, love and lose through the years of Napoleon's invasion.",
+    "pages": 1225,
+    "publishDate": "1869",
+    "rating": 4.3,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12621906-L.jpg"
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "genres": [
+      "Classic",
+      "Romance",
+      "Drama"
+    ],
+    "description": "A married aristocrat falls in love with a cavalry officer and pays for it in a society that forgives him but not her.",
+    "pages": 864,
+    "publishDate": "1878",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13302683-L.jpg"
+  },
+  {
+    "title": "The Death of Ivan Ilyich",
+    "author": "Leo Tolstoy",
+    "genres": [
+      "Classic",
+      "Fiction"
+    ],
+    "description": "A successful judge learns that he is dying, and begins to wonder whether he has lived the right way.",
+    "pages": 116,
+    "publishDate": "1886",
+    "rating": 4.1,
+    "imageUrl": "https://covers.openlibrary.org/b/id/13315519-L.jpg"
+  },
+  {
+    "title": "Resurrection",
+    "author": "Leo Tolstoy",
+    "genres": [
+      "Classic",
+      "Fiction",
+      "Drama"
+    ],
+    "description": "A nobleman on jury duty recognises the accused as a woman he once wronged, and sets out to put it right.",
+    "pages": 519,
+    "publishDate": "1899",
+    "rating": 4.5,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12621909-L.jpg"
+  },
+  {
+    "title": "Hadji Murad",
+    "author": "Leo Tolstoy",
+    "genres": [
+      "Classic",
+      "Historical Fiction"
+    ],
+    "description": "A Chechen commander goes over to the Russians to save his family, and is trusted by neither side.",
+    "pages": 153,
+    "publishDate": "1912",
+    "rating": 0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12621910-L.jpg"
+  },
+  {
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "genres": [
+      "Fiction",
+      "Romance"
+    ],
+    "description": "A Beatles song takes Toru back to his student days in 1960s Tokyo and the two women he loved.",
+    "pages": 389,
+    "publishDate": "1987",
+    "rating": 3.9,
+    "imageUrl": "https://covers.openlibrary.org/b/id/14774777-L.jpg"
+  },
+  {
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "genres": [
+      "Fiction",
+      "Fantasy"
+    ],
+    "description": "A teenage runaway and an old man who talks to cats are drawn towards the same mystery.",
+    "pages": 480,
+    "publishDate": "2002",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15090190-L.jpg"
+  },
+  {
+    "title": "1Q84",
+    "author": "Haruki Murakami",
+    "genres": [
+      "Fiction",
+      "Science Fiction",
+      "Romance"
+    ],
+    "description": "A woman climbs down from a Tokyo expressway into a world with two moons.",
+    "pages": 944,
+    "publishDate": "2009",
+    "rating": 3.7,
+    "imageUrl": "https://covers.openlibrary.org/b/id/11153243-L.jpg"
+  },
+  {
+    "title": "The Wind-Up Bird Chronicle",
+    "author": "Haruki Murakami",
+    "genres": [
+      "Fiction",
+      "Fantasy",
+      "Mystery"
+    ],
+    "description": "Toru Okada goes looking for his cat, then his wife, and ends up at the bottom of a dry well.",
+    "pages": 611,
+    "publishDate": "1994",
+    "rating": 4.2,
+    "imageUrl": "https://covers.openlibrary.org/b/id/15252613-L.jpg"
+  },
+  {
+    "title": "A Wild Sheep Chase",
+    "author": "Haruki Murakami",
+    "genres": [
+      "Fiction",
+      "Fantasy",
+      "Mystery"
+    ],
+    "description": "A Tokyo advertising man is sent to Hokkaido to find one particular sheep with a star on its back.",
+    "pages": 299,
+    "publishDate": "1982",
+    "rating": 4.0,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12498347-L.jpg"
+  }
+]
